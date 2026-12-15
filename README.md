@@ -24,13 +24,40 @@ Sunt pasionată de tehnologie, programare și înțelegerea comportamentului uma
 
 ## 📂 Proiecte principale
 
-### Gestiunea studenților în C
+### 💻 Proiect 1 - Gestiunea studenților în C
 
-Aplicație de consolă care permite adăugarea studenților, validarea mediilor și afișarea listei de studenți.
+Aplicație de consolă dezvoltată în limbajul C, care permite adăugarea studenților, validarea mediilor și afișarea listei de studenți.
 
-🔗 [Vezi proiectul și codul sursă](https://github.com/ralucapetrisor/portofoliu-proiecte/tree/main/proiect1-gestiune-studenti)
+**Funcționalități:**
+- Adăugarea și afișarea studenților.
+- Validarea mediilor introduse.
+- Gestionarea datelor printr-un meniu interactiv.
 
-📁 [Vezi portofoliul meu academic](https://github.com/ralucapetrisor/portofoliu-proiecte)
+🔗 [Vezi codul sursă și documentația](https://github.com/ralucapetrisor/portofoliu-proiecte/tree/main/proiect1-gestiune-studenti)
+
+### 📊 Proiect 2 - Analiza rezultatelor unui chestionar în C++
+
+Aplicație de consolă care realizează analiza statistică descriptivă a răspunsurilor la un chestionar despre concentrarea în timpul studiului.
+
+Acest proiect îmbină două domenii care mă pasionează: informatica și psihologia.
+
+**Funcționalități:**
+- Introducerea și validarea răspunsurilor pe o scală de la 1 la 5.
+- Calcularea mediei aritmetice.
+- Identificarea scorului minim și maxim.
+- Calcularea frecvenței fiecărui răspuns.
+- Afișarea rezultatelor statistice.
+
+Chestionarul este un exemplu educațional, nu un instrument psihologic validat.
+
+🔗 [Vezi codul sursă și documentația](https://github.com/ralucapetrisor/portofoliu-proiecte/tree/main/proiect2-analiza-chestionar)
+
+### 📁 Portofoliul meu academic
+
+Toate proiectele și CV-ul meu sunt disponibile aici:
+
+🔗 [Accesează portofoliul complet](https://github.com/ralucapetrisor/portofoliu-proiecte)
+
 
 ## 📫 Contact
 
